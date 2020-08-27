@@ -3,14 +3,14 @@
 ## Deploy Workflow
 
 1. A private key is essential whose balance must be enough(Free Testnet CKBytes can be claimed from [Faucet](https://faucet.nervos.org/))
-2. Clone `ckb-band-oracle` project to your server
+2. Clone `ckb-band-oracle` and install dependencies
 ```
 $ git clone https://github.com/duanyytop/ckb-band-oracle
 $ cd ckb-band-oracle
 $ yarn install
 ``` 
 3. Add your private key to `.env` file which can be copied from `.env.example`
-4. `yarn start` command will make the development environment work well
+4. Running`yarn start` will make the development environment work well
 5. [PM2](https://pm2.keymetrics.io/docs/usage/quick-start/) can make the production environment work well
 ```
 // For example
